@@ -1,0 +1,22 @@
+{
+    "pet": {
+        "id": 12345,
+        "category": {
+            "id": 1,
+            "name": "dogs"
+        },
+        "name": "Bobby",
+        "photoUrls": ["string"],
+        "tags": [
+            {
+                "id": 1,
+                "name": "friendly"
+            }
+        ],
+        "status": "available"
+    },
+    "updatedPet": {
+        "name": "Bobby Updated",
+        "status": "sold"
+    }
+}
